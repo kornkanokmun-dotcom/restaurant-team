@@ -1,1 +1,4 @@
 "Cake lava : 99 Baht" 
+"banana cake: 29 Baht"
+"parameter geratoooo: 599 Baht"
+"Fruits Pop: 299 Baht"
